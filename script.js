@@ -120,4 +120,46 @@ function showPolicyDetails(topic) {
             <p>Study healthcare systems, public health programs, access to medical services, and healthcare policy decisions.</p>
         `;
     }
+    
+}
+// POLICY COMPARISON
+function comparePolicies() {
+    const first = document.getElementById("policyOne").value;
+    const second = document.getElementById("policyTwo").value;
+
+    const policies = {
+        education: {
+            name: "Education Policy",
+            description: "Focuses on schools, education funding, teaching standards, and access to learning."
+        },
+        economic: {
+            name: "Economic Policy",
+            description: "Focuses on taxation, employment, public spending, and economic development."
+        },
+        environmental: {
+            name: "Environmental Policy",
+            description: "Focuses on climate change, conservation, pollution, and environmental protection."
+        },
+        healthcare: {
+            name: "Healthcare Policy",
+            description: "Focuses on healthcare systems, public health, and access to medical services."
+        }
+    };
+
+    const results = document.getElementById("comparisonResults");
+
+    if (first === second) {
+        results.innerHTML = "<p>Please select two different policy areas.</p>";
+        return;
+    }
+
+    results.innerHTML = `
+        <h3>Comparison Results</h3>
+
+        <h4>${policies[first].name}</h4>
+        <p>${policies[first].description}</p>
+
+        <h4>${policies[second].name}</h4>
+        <p>${policies[second].description}</p>
+    `;
 }
