@@ -93,3 +93,32 @@ main {
     }
 }
 
+/* BUDGET CHART */
+
+#budgetChart {
+    margin-top: 25px;
+}
+
+.budget-chart-row {
+    margin-bottom: 18px;
+}
+
+.budget-chart-label {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 7px;
+    font-size: 14px;
+}
+
+.budget-chart-track {
+    background-color: #e2e8f0;
+    height: 14px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.budget-chart-bar {
+    background-color: #2563eb;
+    height: 14px;
+    border-radius: 10px;
+}
