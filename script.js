@@ -163,3 +163,31 @@ function comparePolicies() {
         <p>${policies[second].description}</p>
     `;
 }
+// GOVERNMENT BUDGET CALCULATOR
+function calculateBudget() {
+
+    const education = Number(document.getElementById("educationBudget").value);
+    const healthcare = Number(document.getElementById("healthcareBudget").value);
+    const defense = Number(document.getElementById("defenseBudget").value);
+    const infrastructure = Number(document.getElementById("infrastructureBudget").value);
+    const safety = Number(document.getElementById("safetyBudget").value);
+
+    const totalBudget = 100;
+
+    const totalSpent = education + healthcare + defense + infrastructure + safety;
+
+    const remaining = totalBudget - totalSpent;
+
+    const results = document.getElementById("budgetResults");
+
+    if ([education, healthcare, defense, infrastructure, safety].some(amount => !Number.isFinite(amount) || amount < 0)) {
+        results.innerHTML = "<p>Please enter valid, non-negative spending amounts.</p>";
+        return;
+    }
+
+    results.innerHTML = `
+        <h4>Budget Results</h4>
+        <p>Total Spending: $${totalSpent} Billion</p>
+        <p>Remaining Budget: $${remaining} Billion</p>
+    `;
+}
