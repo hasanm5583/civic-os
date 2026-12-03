@@ -16,3 +16,8 @@ function searchResearch() {
         }
     });
 }
+function showResearchDetails(topic) {
+    if (topic === "institutions") {
+        alert("Political Institutions: Explore how governments, legislatures, courts, and other institutions operate.");
+    }
+}
