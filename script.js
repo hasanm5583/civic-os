@@ -105,6 +105,22 @@ function showLegislationDetails(topic) {
 
 
 // ======================================
+// LEGISLATIVE BILL STATUS UPDATES
+// ======================================
+
+function updateBillStatus(bill) {
+    const select = document.getElementById(bill + "Select");
+    const status = document.getElementById(bill + "Status");
+
+    if (!select || !status) {
+        return;
+    }
+
+    status.textContent = select.value;
+}
+
+
+// ======================================
 // POLICY ANALYSIS DETAILS
 // ======================================
 
@@ -189,7 +205,6 @@ function comparePolicies() {
 // ======================================
 
 function calculateBudget() {
-
     const education = Number(document.getElementById("educationBudget").value);
     const healthcare = Number(document.getElementById("healthcareBudget").value);
     const defense = Number(document.getElementById("defenseBudget").value);
