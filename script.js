@@ -1,7 +1,6 @@
-
+// RESEARCH LIBRARY SEARCH
 function searchResearch() {
     const searchInput = document.getElementById("researchSearch");
-
     const searchText = searchInput.value.toLowerCase();
 
     const researchCards = document.querySelectorAll("#research .card");
@@ -16,14 +15,28 @@ function searchResearch() {
         }
     });
 }
+
+
+// RESEARCH DETAIL PANELS
 function showResearchDetails(topic) {
+    const panel = document.getElementById("researchDetails");
+
     if (topic === "institutions") {
-        alert("Political Institutions: Explore how governments, legislatures, courts, and other institutions operate.");
+        panel.innerHTML = `
+            <h3>Political Institutions</h3>
+            <p>Study how legislatures, courts, executives, and other institutions organize and exercise government authority.</p>
+        `;
     }
     else if (topic === "policy") {
-    alert("Public Policy: Study how governments create policies to address public issues.");
-}
+        panel.innerHTML = `
+            <h3>Public Policy</h3>
+            <p>Explore how governments identify public problems, develop solutions, and evaluate their effects.</p>
+        `;
+    }
     else if (topic === "international") {
-    alert("International Relations: Explore diplomacy, international organizations, and relationships between countries.");
-}
+        panel.innerHTML = `
+            <h3>International Relations</h3>
+            <p>Explore diplomacy, international organizations, cooperation, and relationships between countries.</p>
+        `;
+    }
 }
