@@ -40,3 +40,28 @@ function showResearchDetails(topic) {
         `;
     }
 }
+
+
+// GOVERNMENT TRACKER DETAILS
+function showGovernmentDetails(branch) {
+    const panel = document.getElementById("governmentDetails");
+
+    if (branch === "executive") {
+        panel.innerHTML = `
+            <h3>Executive Branch</h3>
+            <p>The executive branch carries out and enforces laws. It includes the President and executive departments in the United States federal government.</p>
+        `;
+    }
+    else if (branch === "legislative") {
+        panel.innerHTML = `
+            <h3>Legislative Branch</h3>
+            <p>The legislative branch makes federal laws. In the United States, Congress consists of the Senate and the House of Representatives.</p>
+        `;
+    }
+    else if (branch === "judicial") {
+        panel.innerHTML = `
+            <h3>Judicial Branch</h3>
+            <p>The judicial branch interprets laws and resolves legal disputes. The federal court system includes the Supreme Court and lower federal courts.</p>
+        `;
+    }
+}
