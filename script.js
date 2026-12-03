@@ -23,4 +23,7 @@ function showResearchDetails(topic) {
     else if (topic === "policy") {
     alert("Public Policy: Study how governments create policies to address public issues.");
 }
+    else if (topic === "international") {
+    alert("International Relations: Explore diplomacy, international organizations, and relationships between countries.");
+}
 }
