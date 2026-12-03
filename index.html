@@ -162,6 +162,36 @@
     <h3>Policy Details</h3>
     <p>Select a policy topic to learn more.</p>
 </div>
+    <div class="card">
+    <h3>Policy Comparison</h3>
+    <p>Compare two public policy areas.</p>
+
+    <label for="policyOne">First Policy:</label>
+    <select id="policyOne">
+        <option value="education">Education Policy</option>
+        <option value="economic">Economic Policy</option>
+        <option value="environmental">Environmental Policy</option>
+        <option value="healthcare">Healthcare Policy</option>
+    </select>
+
+    <br><br>
+
+    <label for="policyTwo">Second Policy:</label>
+    <select id="policyTwo">
+        <option value="education">Education Policy</option>
+        <option value="economic">Economic Policy</option>
+        <option value="environmental">Environmental Policy</option>
+        <option value="healthcare" selected>Healthcare Policy</option>
+    </select>
+
+    <br><br>
+
+    <button onclick="comparePolicies()">
+        Compare Policies
+    </button>
+
+    <div id="comparisonResults"></div>
+</div>
 </section>
     
 <section id="legislation" class="legislation">
