@@ -230,7 +230,18 @@
     <div class="bill-record">
         <h4>Bill 002 — Clean Communities Act</h4>
         <p>Purpose: Support community environmental programs.</p>
-        <p>Status: Under Committee Review</p>
+        <p>Current Status: <span id="bill002Status">Committee Review</span></p>
+
+<select id="bill002Select">
+    <option value="Introduced">Introduced</option>
+    <option value="Committee Review" selected>Committee Review</option>
+    <option value="Passed">Passed</option>
+    <option value="Rejected">Rejected</option>
+</select>
+
+<button onclick="updateBillStatus('bill002')">
+    Update Status
+</button>
     </div>
 </div>
     <div class="card">
