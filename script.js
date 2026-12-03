@@ -20,4 +20,7 @@ function showResearchDetails(topic) {
     if (topic === "institutions") {
         alert("Political Institutions: Explore how governments, legislatures, courts, and other institutions operate.");
     }
+    else if (topic === "policy") {
+    alert("Public Policy: Study how governments create policies to address public issues.");
+}
 }
