@@ -206,7 +206,33 @@
     Explore Topic
 </button>
     </div>
+<div class="card">
+    <h3>Example Bill Records</h3>
+    <p>These are fictional bills for demonstration purposes.</p>
 
+    <div class="bill-record">
+        <h4>Bill 001 — Education Access Act</h4>
+        <p>Purpose: Expand access to educational resources.</p>
+        <p>Current Status: <span id="bill001Status">Introduced</span></p>
+
+<select id="bill001Select">
+    <option value="Introduced">Introduced</option>
+    <option value="Committee Review">Committee Review</option>
+    <option value="Passed">Passed</option>
+    <option value="Rejected">Rejected</option>
+</select>
+
+<button onclick="updateBillStatus('bill001')">
+    Update Status
+</button>
+    </div>
+
+    <div class="bill-record">
+        <h4>Bill 002 — Clean Communities Act</h4>
+        <p>Purpose: Support community environmental programs.</p>
+        <p>Status: Under Committee Review</p>
+    </div>
+</div>
     <div class="card">
         <h3>Legislative Committees</h3>
         <p>Learn how committees review and discuss proposed legislation.</p>
