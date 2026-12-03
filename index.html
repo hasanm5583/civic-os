@@ -227,7 +227,59 @@
     <p>Select a legislative topic to learn more.</p>
 </div>
 </section>
+<!-- GOVERNMENT BUDGET SIMULATOR -->
+<section id="budget" class="budget">
 
+    <h2>Government Budget Simulator</h2>
+
+    <p>
+        Explore how government spending is distributed
+        across different public services.
+    </p>
+
+    <div class="card">
+        <h3>Budget Overview</h3>
+        <p>Adjust spending priorities and explore budget decisions.</p>
+        <p>Data status: Demonstration simulation</p>
+    </div>
+<div class="card">
+    <h3>Spending Allocations</h3>
+    <p>Adjust the simulated government budget.</p>
+    <p>All amounts are in billions of dollars ($B).</p>
+
+    <label for="educationBudget">Education:</label>
+    <input type="number" id="educationBudget" value="20" min="0">
+    <br><br>
+
+    <label for="healthcareBudget">Healthcare:</label>
+    <input type="number" id="healthcareBudget" value="25" min="0">
+    <br><br>
+
+    <label for="defenseBudget">Defense:</label>
+    <input type="number" id="defenseBudget" value="25" min="0">
+    <br><br>
+
+    <label for="infrastructureBudget">Infrastructure:</label>
+    <input type="number" id="infrastructureBudget" value="20" min="0">
+    <br><br>
+
+    <label for="safetyBudget">Public Safety:</label>
+    <input type="number" id="safetyBudget" value="10" min="0">
+</div>
+    <div class="card">
+    <h3>Budget Summary</h3>
+
+    <p>Total Available Budget: $100 Billion</p>
+
+    <button onclick="calculateBudget()">
+        Calculate Budget
+    </button>
+
+    <div id="budgetResults">
+        <p>Adjust spending and calculate your budget.</p>
+    </div>
+</div>
+</section>
 
 
 </main>
