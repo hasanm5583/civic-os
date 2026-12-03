@@ -55,7 +55,7 @@ function showGovernmentDetails(branch) {
     else if (branch === "legislative") {
         panel.innerHTML = `
             <h3>Legislative Branch</h3>
-            <p>The legislative branch makes federal laws. In the United States, Congress consists of the Senate and the House of Representatives.</p>
+            <p>The legislative branch makes federal laws. Congress consists of the Senate and House of Representatives.</p>
         `;
     }
     else if (branch === "judicial") {
@@ -87,6 +87,37 @@ function showLegislationDetails(topic) {
         panel.innerHTML = `
             <h3>Voting Records</h3>
             <p>Voting records show how legislators vote on proposed laws. CIVIC OS currently uses example voting information, not verified live records.</p>
+        `;
+    }
+}
+
+
+// POLICY ANALYSIS DETAILS
+function showPolicyDetails(topic) {
+    const panel = document.getElementById("policyDetails");
+
+    if (topic === "education") {
+        panel.innerHTML = `
+            <h3>Education Policy</h3>
+            <p>Explore how governments shape schools, education funding, teaching standards, and access to learning.</p>
+        `;
+    }
+    else if (topic === "economic") {
+        panel.innerHTML = `
+            <h3>Economic Policy</h3>
+            <p>Study how governments use taxation, public spending, employment programs, and economic regulations.</p>
+        `;
+    }
+    else if (topic === "environmental") {
+        panel.innerHTML = `
+            <h3>Environmental Policy</h3>
+            <p>Explore government approaches to climate change, conservation, pollution, and environmental protection.</p>
+        `;
+    }
+    else if (topic === "healthcare") {
+        panel.innerHTML = `
+            <h3>Healthcare Policy</h3>
+            <p>Study healthcare systems, public health programs, access to medical services, and healthcare policy decisions.</p>
         `;
     }
 }
