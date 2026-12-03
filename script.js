@@ -65,3 +65,28 @@ function showGovernmentDetails(branch) {
         `;
     }
 }
+
+
+// LEGISLATIVE TRACKER DETAILS
+function showLegislationDetails(topic) {
+    const panel = document.getElementById("legislationDetails");
+
+    if (topic === "bills") {
+        panel.innerHTML = `
+            <h3>Proposed Bills</h3>
+            <p>Explore how proposed bills are introduced, reviewed, debated, and considered for approval. The examples in CIVIC OS are demonstration data.</p>
+        `;
+    }
+    else if (topic === "committees") {
+        panel.innerHTML = `
+            <h3>Legislative Committees</h3>
+            <p>Committees examine proposed legislation, hold discussions, and may recommend changes before a bill reaches the full legislative chamber.</p>
+        `;
+    }
+    else if (topic === "voting") {
+        panel.innerHTML = `
+            <h3>Voting Records</h3>
+            <p>Voting records show how legislators vote on proposed laws. CIVIC OS currently uses example voting information, not verified live records.</p>
+        `;
+    }
+}
