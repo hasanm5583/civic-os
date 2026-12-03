@@ -1,4 +1,7 @@
+// ======================================
 // RESEARCH LIBRARY SEARCH
+// ======================================
+
 function searchResearch() {
     const searchInput = document.getElementById("researchSearch");
     const searchText = searchInput.value.toLowerCase();
@@ -17,7 +20,10 @@ function searchResearch() {
 }
 
 
+// ======================================
 // RESEARCH DETAIL PANELS
+// ======================================
+
 function showResearchDetails(topic) {
     const panel = document.getElementById("researchDetails");
 
@@ -42,7 +48,10 @@ function showResearchDetails(topic) {
 }
 
 
+// ======================================
 // GOVERNMENT TRACKER DETAILS
+// ======================================
+
 function showGovernmentDetails(branch) {
     const panel = document.getElementById("governmentDetails");
 
@@ -67,7 +76,10 @@ function showGovernmentDetails(branch) {
 }
 
 
+// ======================================
 // LEGISLATIVE TRACKER DETAILS
+// ======================================
+
 function showLegislationDetails(topic) {
     const panel = document.getElementById("legislationDetails");
 
@@ -92,7 +104,10 @@ function showLegislationDetails(topic) {
 }
 
 
+// ======================================
 // POLICY ANALYSIS DETAILS
+// ======================================
+
 function showPolicyDetails(topic) {
     const panel = document.getElementById("policyDetails");
 
@@ -120,9 +135,13 @@ function showPolicyDetails(topic) {
             <p>Study healthcare systems, public health programs, access to medical services, and healthcare policy decisions.</p>
         `;
     }
-    
 }
+
+
+// ======================================
 // POLICY COMPARISON
+// ======================================
+
 function comparePolicies() {
     const first = document.getElementById("policyOne").value;
     const second = document.getElementById("policyTwo").value;
@@ -163,7 +182,12 @@ function comparePolicies() {
         <p>${policies[second].description}</p>
     `;
 }
+
+
+// ======================================
 // GOVERNMENT BUDGET CALCULATOR
+// ======================================
+
 function calculateBudget() {
 
     const education = Number(document.getElementById("educationBudget").value);
@@ -174,20 +198,62 @@ function calculateBudget() {
 
     const totalBudget = 100;
 
-    const totalSpent = education + healthcare + defense + infrastructure + safety;
-
-    const remaining = totalBudget - totalSpent;
+    const categories = [
+        { name: "Education", amount: education },
+        { name: "Healthcare", amount: healthcare },
+        { name: "Defense", amount: defense },
+        { name: "Infrastructure", amount: infrastructure },
+        { name: "Public Safety", amount: safety }
+    ];
 
     const results = document.getElementById("budgetResults");
+    const chart = document.getElementById("budgetChart");
 
-    if ([education, healthcare, defense, infrastructure, safety].some(amount => !Number.isFinite(amount) || amount < 0)) {
+    if (categories.some(item =>
+        !Number.isFinite(item.amount) || item.amount < 0
+    )) {
         results.innerHTML = "<p>Please enter valid, non-negative spending amounts.</p>";
+        chart.innerHTML = "";
         return;
     }
+
+    const totalSpent = categories.reduce(
+        (sum, item) => sum + item.amount, 0
+    );
+
+    const remaining = totalBudget - totalSpent;
 
     results.innerHTML = `
         <h4>Budget Results</h4>
         <p>Total Spending: $${totalSpent} Billion</p>
         <p>Remaining Budget: $${remaining} Billion</p>
+    `;
+
+    const largestAmount = Math.max(
+        ...categories.map(item => item.amount),
+        1
+    );
+
+    chart.innerHTML = `
+        <h3>Spending Breakdown</h3>
+
+        ${categories.map(item => {
+            const width = (item.amount / largestAmount) * 100;
+
+            return `
+                <div class="budget-chart-row">
+                    <div class="budget-chart-label">
+                        <span>${item.name}</span>
+                        <span>$${item.amount}B</span>
+                    </div>
+
+                    <div class="budget-chart-track">
+                        <div class="budget-chart-bar"
+                             style="width: ${width}%;">
+                        </div>
+                    </div>
+                </div>
+            `;
+        }).join("")}
     `;
 }
