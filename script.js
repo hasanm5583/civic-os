@@ -1,9 +1,18 @@
-let ownerName = "Hasan Mahmud"; // update the part BETWEEN the "quotes"
-let userName = "hasanm5583"; // same here
 
-document.querySelectorAll(".owner-name").forEach((e) => {
-    e.innerHTML = ownerName;
-});
+function searchResearch() {
+    const searchInput = document.getElementById("researchSearch");
 
-document.querySelector("#github").href = "http://github.com/" + userName;
-document.querySelector("#fork").href = "http://github.com/" + userName + "/" + userName + ".github.io";
+    const searchText = searchInput.value.toLowerCase();
+
+    const researchCards = document.querySelectorAll("#research .card");
+
+    researchCards.forEach(function(card) {
+        const cardText = card.textContent.toLowerCase();
+
+        if (cardText.includes(searchText)) {
+            card.style.display = "block";
+        } else {
+            card.style.display = "none";
+        }
+    });
+}
