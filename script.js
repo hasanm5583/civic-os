@@ -121,6 +121,42 @@ function updateBillStatus(bill) {
 
 
 // ======================================
+// VOTING ANALYSIS
+// ======================================
+
+function analyzeVotes() {
+    const yesVotes = 60;
+    const noVotes = 30;
+    const abstentions = 10;
+
+    const totalVotes = yesVotes + noVotes + abstentions;
+
+    const yesPercentage = (yesVotes / totalVotes) * 100;
+    const noPercentage = (noVotes / totalVotes) * 100;
+    const abstainPercentage = (abstentions / totalVotes) * 100;
+
+    const results = document.getElementById("votingAnalysis");
+
+    results.innerHTML = `
+        <h4>Voting Analysis Results</h4>
+
+        <p>Total Votes: ${totalVotes}</p>
+
+        <p>Yes: ${yesPercentage}%</p>
+        <p>No: ${noPercentage}%</p>
+        <p>Abstain: ${abstainPercentage}%</p>
+
+        <p>
+            The Education Access Act received more Yes votes
+            than No votes in this demonstration.
+        </p>
+
+        <p>Data status: Fictional demonstration data</p>
+    `;
+}
+
+
+// ======================================
 // POLICY ANALYSIS DETAILS
 // ======================================
 
