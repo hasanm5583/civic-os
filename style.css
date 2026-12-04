@@ -128,3 +128,57 @@ main {
     <p><strong>Import Method:</strong> Manually entered</p>
     <p><strong>Live API Connection:</strong> Not connected</p>
 </div>
+/* =================================
+   CIVIC OS INFORMATION PANELS
+================================= */
+
+#researchDetails,
+#governmentDetails,
+#legislationDetails,
+#policyDetails,
+#comparisonResults,
+#votingAnalysis,
+#budgetResults,
+#verifiedBillData {
+    background-color: #f8fafc;
+    border: 1px solid #dbe3ed;
+    border-radius: 10px;
+    padding: 18px;
+    margin-top: 20px;
+}
+
+/* LEGISLATIVE BILL RECORDS */
+
+.bill-record {
+    background-color: #ffffff;
+    border: 1px solid #dbe3ed;
+    border-left: 5px solid #174ea6;
+    border-radius: 8px;
+    padding: 18px;
+    margin: 15px 0;
+}
+
+/* DATA SOURCE INFORMATION */
+
+.data-source-info {
+    background-color: #f1f5f9;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 15px;
+    font-size: 13px;
+}
+
+/* BUDGET VISUALIZATION */
+
+.budget-chart-row {
+    padding: 5px 0;
+}
+
+/* IMPROVED BUTTON INTERACTION */
+
+button:focus-visible,
+select:focus-visible,
+input:focus-visible {
+    outline: 3px solid #93c5fd;
+    outline-offset: 3px;
+}
