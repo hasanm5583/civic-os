@@ -49,25 +49,6 @@ The project aims to make political science and government research more accessib
 
 **Note:** Some records and voting figures are fictional demonstration data. Historical records are manually entered. Automatic live government API integration is not yet implemented.
 
-## Technologies
-
-- HTML
-- CSS
-- JavaScript
-- GitHub
-- GitHub Pages
-
-## Project Structure
-
-```text
-CIVIC-OS/
-│
-├── index.html
-├── style.css
-├── script.js
-└── README.md
-```
-
 ## Project Goals
 
 - Make government research easier to explore.
